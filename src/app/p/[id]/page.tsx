@@ -23,7 +23,7 @@ export default async function ProfilePage({ params }: Props) {
       <section className={styles.intro} aria-labelledby="profile-title">
         <Avatar member={member} large />
         <div><p className="eyebrow">UM PRESENTE A PENSAR EM MIM</p><h1 id="profile-title">Olá, sou {member.name}<span aria-hidden="true">.</span></h1>{member.introduction && <p className={styles.introduction}>{member.introduction}</p>}<ul className={styles.interests} aria-label="Interesses">{member.interests.map(interest => <li key={interest}>{interest}</li>)}</ul></div>
-        <span className={styles.introStar} aria-hidden="true">✳</span>
+        <svg className={styles.introStar} aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" /></svg>
       </section>
       <div className={styles.content}>
         <section className={styles.wishes} aria-labelledby="wishes-title">
